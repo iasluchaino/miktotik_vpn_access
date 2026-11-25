@@ -184,6 +184,7 @@
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=login.tailscale.com type=FWD comment="tailscale" } on-error={}
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=packages.bacularis.app type=FWD comment="Bacularis" } on-error={}
 
+
 # ===================== TELEGRAM =====================
 :do { /ip firewall address-list add address=telegram.org list=vpn_access comment=Telegram } on-error={}
 :do { /ip firewall address-list add address=api.telegram.org list=vpn_access comment=Telegram } on-error={}
@@ -196,6 +197,15 @@
 :do { /ip firewall address-list add address=desktop.telegram.org list=vpn_access comment=Telegram } on-error={}
 :do { /ip firewall address-list add address=149.154.160.0/20 list=vpn_access comment=Telegram } on-error={}
 :do { /ip firewall address-list add address=91.108.0.0/16 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=91.105.192.0/23 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=91.108.4.0/22 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=91.108.8.0/22 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=91.108.12.0/22 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=91.108.16.0/22 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=91.108.20.0/22 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=91.108.56.0/22 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=149.154.160.0/20 list=vpn_access comment=Telegram } on-error={}
+:do { /ip firewall address-list add address=185.76.151.0/24 list=vpn_access comment=Telegram } on-error={}
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=telegram.org type=FWD comment=Telegram } on-error={}
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=api.telegram.org type=FWD comment=Telegram } on-error={}
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=t.me type=FWD comment=Telegram } on-error={}
