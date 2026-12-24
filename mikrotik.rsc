@@ -232,6 +232,7 @@
 :do { /ip firewall address-list add address=whatsapp.net list=vpn_access comment=WhatsApp } on-error={}
 :do { /ip firewall address-list add address=g-fallback.whatsapp.net list=vpn_access comment=WhatsApp } on-error={}
 :do { /ip firewall address-list add address=chat-fallback.cdn.whatsapp.net list=vpn_access comment=WhatsApp } on-error={}
+:do { /ip firewall address-list add address=mmx-ds.cdn.whatsapp.net list=vpn_access comment=WhatsApp } on-error={}
 :do { /ip firewall address-list add address=mmg.whatsapp.net list=vpn_access comment=WhatsApp } on-error={}
 :do { /ip firewall address-list add address=wa.me list=vpn_access comment=WhatsApp } on-error={}
 :do { /ip firewall address-list add list=vpn_access address=31.13.64.0/18 comment=WhatsApp } on-error={}
