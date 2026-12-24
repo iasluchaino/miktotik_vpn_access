@@ -261,6 +261,10 @@
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=g-fallback.whatsapp.net type=FWD comment=WhatsApp } on-error={}
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=mmg.whatsapp.net type=FWD comment=WhatsApp } on-error={}
 :do { /ip dns static add address-list=vpn_access match-subdomain=yes name=wa.me type=FWD comment=WhatsApp } on-error={}
+:do { /ip dns static add address-list=vpn_access match-subdomain=yes name=media-ams2-1.cdn.whatsapp.net type=FWD comment=WhatsApp } on-error={}
+:do { /ip dns static add address-list=vpn_access match-subdomain=yes name=media-ams4-1.cdn.whatsapp.net type=FWD comment=WhatsApp } on-error={}
+:do { /ip dns static add address-list=vpn_access match-subdomain=yes name=media-arn2-1.cdn.whatsapp.net type=FWD comment=WhatsApp } on-error={}
+:do { /ip dns static add address-list=vpn_access match-subdomain=yes name=media-hel3-1.cdn.whatsapp.net type=FWD comment=WhatsApp } on-error={}
 
 # ===================== DISCORD =====================
 :do { /ip firewall address-list add address=dis.gd list=vpn_access comment="Discord" } on-error={}
